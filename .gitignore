@@ -1,0 +1,28 @@
+# ===== 聊天数据与研究产物（绝不入库）=====
+聊天分析/
+聊天分析-群聊演示/
+sns_media/
+*.jsonl
+
+# 会话清单与密钥
+.all_sessions.json
+all_keys.json
+*_keys.json
+
+# 第三方二进制与解压目录
+extracted/
+chatlog_*.zip
+chatlog-darwin-*
+
+# 运行环境与缓存
+.venv*/
+.venv-playwright/
+__pycache__/
+*.py[cod]
+.temp/
+.DS_Store
+
+# 报告产物（源码仓库不放成品）
+*.png
+*.jpg
+*.jpeg
